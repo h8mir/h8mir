@@ -1,16 +1,20 @@
-## Hi there 👋
+### Merhaba, ben Hasan! 👋
 
-<!--
-**h8mir/h8mir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Yazılım Mühendisliği Öğrencisi @Hasan Kalyoncu Üniversitesi**
+📱 **Mobil Geliştirici (React Native Odaklı)**
 
-Here are some ideas to get you started:
+Kullanıcı deneyimini ön planda tutan, performanslı ve modern mobil uygulamalar geliştirmeye odaklanmış bir yazılım mühendisliği öğrencisiyim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 **Mobil Uygulama Mimarisi & Clean Code** prensipleri üzerine yoğunlaşıyorum.
+- 🎓 Hem **Yazılım Mühendisliği** hem de **Bilgisayar Programcılığı** okuyorum.
+- ⚡ **Hedefim:** Global ölçekte kullanılan mobil ürünler geliştirmek.
+
+### 🛠️ Teknolojiler & Araçlar
+**Diller:** JavaScript (ES6+), Java, SQL
+**Mobil:** React Native, React Navigation, Expo
+**Backend & Araçlar:** REST APIs, Git, Context API
+
+### 📫 İletişim
+[<img align="left" alt="Hasan | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
+[linkedin]: https://www.linkedin.com/in/hasan-kılınç-26206736b/
